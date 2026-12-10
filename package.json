@@ -1,0 +1,18 @@
+{
+  "name": "github-trending-feishu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "把 GitHub Trending 每日榜制作成飞书群机器人卡片",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "collect": "node scripts/collect.mjs",
+    "push": "node scripts/push.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0"
+  }
+}
